@@ -1,0 +1,112 @@
+# Laravel
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+application/vendor
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Storage - User Uploaded Files (NEVER push to Git)
+/storage/temp/*
+!/storage/temp/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/avatars/*
+!/storage/avatars/.gitkeep
+/storage/logos/*
+!/storage/logos/.gitkeep
+/storage/logos/app/*
+!/storage/logos/app/.gitkeep
+/storage/logos/clients/*
+!/storage/logos/clients/.gitkeep
+/storage/files/*
+!/storage/files/.gitkeep
+/storage/app/*
+!/storage/app/.gitkeep
+!/storage/app/public
+/storage/tinx/*
+!/storage/tinx/.gitkeep
+
+# Ignore all .gitignore files in storage (except root)
+/storage/**/.gitignore
+/bootstrap/cache/.gitignore
+
+# Bootstrap cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+
+# Public uploads
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Composer
+composer.phar
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Testing
+/coverage
+/.phpunit.cache
+
+# Logs
+*.log
+laravel-cli.log
+
+# OS
+Thumbs.db
+
+# Build artifacts
+/public/mix-manifest.json
+/public/js/app.js
+/public/css/app.css
+
+# Database
+*.sqlite
+*.sqlite-journal
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Editor backup files
+*.bak
+*.orig
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+boost.json
+copilot-instructions.md
